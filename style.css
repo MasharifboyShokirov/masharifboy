@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 40px;
+    background: #f7f9fc;
+}
+
+.tag {
+    display: inline-block;
+    background: #eef4ff;
+    color: #3a6ff7;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #111;
+    margin-top: 10px;
+}
+
+.subtitle {
+    max-width: 500px;
+    margin: 10px auto 25px;
+    color: #555;
+    font-size: 15px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.primary {
+    background: #3a6ff7;
+    color: white;
+}
+
+.secondary {
+    border: 1px solid #ccc;
+    color: #333;
+    background: white;
+}
+
+.video-box {
+    width: 80%;
+    max-width: 750px;
+    height: 220px;
+    background: #5da5ff;
+    margin: 0 auto;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.video-btn {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.video-btn span {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 3px;
+}
+#screen{
+    width: 10px;
+    height: 10px;
+    margin-left: 10px;
+}
